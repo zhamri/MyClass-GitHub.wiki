@@ -2,4 +2,5 @@
 
 * [GitHub Guides (Hello World)](https://guides.github.com/activities/hello-world/)
 * [Understanding the GitHub Flow](https://guides.github.com/introduction/flow/)
+* [Other Guides](https://guides.github.com/)
 * [GitHub Explore](https://github.com/explore)
