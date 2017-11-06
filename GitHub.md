@@ -5,3 +5,4 @@
 * [Other Guides](https://guides.github.com/)
 * [GitHub Explore](https://github.com/explore)
 * [Youtube Channel](https://www.youtube.com/githubguides)
+* [On-Demand Training](https://services.github.com/on-demand/)
